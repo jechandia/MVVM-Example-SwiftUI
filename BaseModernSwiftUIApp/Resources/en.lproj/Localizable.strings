@@ -1,0 +1,16 @@
+"tab.users" = "Users";
+"tab.settings" = "Settings";
+"users.title" = "Users";
+"users.search" = "Search by name";
+"users.empty.title" = "No results";
+"users.empty.description" = "There are no users to display.";
+"users.error.title" = "Error";
+"common.retry" = "Retry";
+"common.ok" = "OK";
+"settings.title" = "Settings";
+"settings.profile" = "Profile";
+"settings.username" = "Username";
+"settings.appearance" = "Appearance";
+"settings.darkMode" = "Dark mode";
+"settings.info" = "Info";
+"settings.version" = "Version";
